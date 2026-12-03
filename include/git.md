@@ -3,9 +3,9 @@
 This book was built from the following commit of [nostr-protocol/nips](https://github.com/nostr-protocol/nips). If something here disagrees with upstream, upstream wins.
 
 ```
-commit bec0fc89e75645e77a06d145598246efca844457
-Author: Dumitru <dum.preguza@gmail.com>
-Date:   Mon Nov 16 15:18:41 2026 +0100
+commit 7b2b4633a305db26e8356bb5454a6c190ad6083e
+Author: mattn <mattn.jp@gmail.com>
+Date:   Wed Dec 2 15:21:23 2026 +0000
 
-    nip73: Add OSM tag kind (#2224)
+    Clarify NIP-42 authentication timing (#2563)
 ```

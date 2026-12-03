@@ -385,6 +385,12 @@
       <td><code>"a"</code> (kind:30000 follow set)</td>
       </tr>
       <tr>
+      <td>Subscribed mute sets</td>
+      <td>10026</td>
+      <td>mute sets the user applies on top of their own mute list</td>
+      <td><code>"a"</code> (kind:30029 mute set)</td>
+      </tr>
+      <tr>
       <td>Emojis</td>
       <td>10030</td>
       <td>user preferred emojis and pointers to emoji sets</td>
@@ -553,6 +559,15 @@
       <td>30015</td>
       <td>interest topics represented by a bunch of “hashtags”</td>
       <td><code>"t"</code> (hashtags)</td>
+      </tr>
+      <tr>
+      <td>Mute sets</td>
+      <td>30029</td>
+      <td>shareable mute lists<br><code>description</code> SHOULD say
+      what it mutes and how items get added</td>
+      <td><code>"p"</code> (pubkeys), <code>"t"</code> (hashtags),
+      <code>"word"</code> (lowercase string), <code>"e"</code>
+      (threads)</td>
       </tr>
       <tr>
       <td>Emoji sets</td>

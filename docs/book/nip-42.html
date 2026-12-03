@@ -306,6 +306,13 @@
       by the relay. The client MAY decide to send its <code>AUTH</code>
       event at any point and the authenticated session is valid
       afterwards for the duration of the connection.</p>
+      <p>When a relay advertises <code>auth_required</code> as
+      <code>true</code> in its <a href="nip-11.html">NIP-11</a>
+      information document, it MUST send an <code>AUTH</code> challenge
+      immediately after the connection is established, before the client
+      is expected to send any other message. Clients SHOULD wait for
+      this challenge before sending <code>REQ</code> or
+      <code>EVENT</code> messages to such relays.</p>
       <h4 data-number="9.2.4.1"
       id="nip-42-auth-required-in-response-to-a-req-message"><code>auth-required</code>
       in response to a <code>REQ</code> message</h4>
@@ -326,11 +333,10 @@ relay: [&quot;EVENT&quot;, &quot;sub_1&quot;, {...}]
 relay: [&quot;EVENT&quot;, &quot;sub_1&quot;, {...}]
 relay: [&quot;EVENT&quot;, &quot;sub_1&quot;, {...}]
 ...</code></pre>
-      <p>In this case, the <code>AUTH</code> message from the relay
-      could be sent right as the client connects or it can be sent
-      immediately before the <code>CLOSED</code> is sent. The only
-      requirement is that <em>the client must have a stored challenge
-      associated with that relay</em> so it can act upon that in
+      <p>In this case, the <code>AUTH</code> message from the relay may
+      have been sent when the client connected or immediately before the
+      <code>CLOSED</code> message. The client must have a stored
+      challenge associated with that relay so it can act upon that in
       response to the <code>auth-required</code> <code>CLOSED</code>
       message.</p>
       <h4 data-number="9.2.4.2"
