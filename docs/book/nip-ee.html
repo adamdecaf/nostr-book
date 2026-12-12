@@ -348,7 +348,7 @@
       <h4 data-number="5.14.3.1" id="nip-ee-groups">Groups</h4>
       <p>Groups are created by their first member, who then invites one
       or more other members. Groups evolve over time in blocks called
-      <code>Epochs</code>. New epochs are proposed via one ore more
+      <code>Epochs</code>. New epochs are proposed via one or more
       <code>Proposal</code> messages and then committed to via a
       <code>Commit</code> message.</p>
       <h4 data-number="5.14.3.2" id="nip-ee-clients">Clients</h4>
@@ -540,7 +540,7 @@
       Extension</h3>
       <p>As mentioned above, the <code>nostr_group_data</code> extension
       is a required MLS extension used to associate Nostr-specific data
-      with an MLS group in a cryptographically secure and proveable way.
+      with an MLS group in a cryptographically secure and provable way.
       This extension MUST be included as a required capability when
       creating a new group.</p>
       <p>The extension stores the following data about the group:</p>
@@ -778,7 +778,7 @@
       group by members. These are contained within the
       <code>MLSMessage</code> object. The format of these messages
       should be unsigned Nostr events of the appropriate kind. For
-      normal DM or group messages, clents SHOULD use
+      normal DM or group messages, clients SHOULD use
       <code>kind: 9</code> chat message events. If the user reacts to a
       message, it would be a <code>kind: 7</code> event, and so on.</p>
       <p>This means that once the application message has been decrypted
