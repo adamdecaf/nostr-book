@@ -577,18 +577,11 @@
       href="nip-30.html">NIP-30</a>)</td>
       </tr>
       <tr>
-      <td>Release artifact sets</td>
-      <td>30063</td>
-      <td>group of artifacts of a software release</td>
-      <td><code>"e"</code> (kind:1063 <a href="nip-94.html">file
-      metadata</a> events), <code>"a"</code> (software application
-      event)</td>
-      </tr>
-      <tr>
       <td>App curation sets</td>
       <td>30267</td>
-      <td>references to multiple software applications</td>
-      <td><code>"a"</code> (software application event)</td>
+      <td>references to multiple <a href="nip-82.html">software
+      applications</a></td>
+      <td><code>"a"</code> (kind:32267 software application events)</td>
       </tr>
       <tr>
       <td>Calendar</td>
@@ -688,26 +681,7 @@
   &quot;content&quot;: &quot;&quot;,
   &quot;sig&quot;: &quot;a9a4e2192eede77e6c9d24ddfab95ba3ff7c03fbd07ad011fff245abea431fb4d3787c2d04aad001cb039cb8de91d83ce30e9a94f82ac3c5a2372aa1294a96bd&quot;
 }</code></pre>
-      <h4 data-number="8.2.3.3"
-      id="nip-51-a-release-artifact-set-of-an-example-app">A <em>release
-      artifact set</em> of an Example App</h4>
-      <pre class="yaml"><code>{
-  &quot;id&quot;: &quot;567b41fc9060c758c4216fe5f8d3df7c57daad7ae757fa4606f0c39d4dd220ef&quot;,
-  &quot;pubkey&quot;: &quot;d6dc95542e18b8b7aec2f14610f55c335abebec76f3db9e58c254661d0593a0c&quot;,
-  &quot;created_at&quot;: 1695327657,
-  &quot;kind&quot;: 30063,
-  &quot;content&quot;: &quot;Release notes in markdown&quot;,
-  &quot;tags&quot;: [
-    [&quot;d&quot;, &quot;com.example.app@0.0.1&quot;],
-    [&quot;e&quot;, &quot;d78ba0d5dce22bfff9db0a9e996c9ef27e2c91051de0c4e1da340e0326b4941e&quot;], // Windows exe
-    [&quot;e&quot;, &quot;f27e2c91051de0c4e1da0d5dce22bfff9db0a9340e0326b4941ed78bae996c9e&quot;], // MacOS dmg
-    [&quot;e&quot;, &quot;9d24ddfab95ba3ff7c03fbd07ad011fff245abea431fb4d3787c2d04aad02332&quot;], // Linux AppImage
-    [&quot;e&quot;, &quot;340e0326b340e0326b4941ed78ba340e0326b4941ed78ba340e0326b49ed78ba&quot;], // PWA
-    [&quot;a&quot;, &quot;32267:d6dc95542e18b8b7aec2f14610f55c335abebec76f3db9e58c254661d0593a0c:com.example.app&quot;] // Reference to parent software application
-  ],
-  &quot;sig&quot;: &quot;a9a4e2192eede77e6c9d24ddfab95ba3ff7c03fbd07ad011fff245abea431fb4d3787c2d04aad001cb039cb8de91d83ce30e9a94f82ac3c5a2372aa1294a96bd&quot;
-}</code></pre>
-      <h4 data-number="8.2.3.4" id="nip-51-an-app-curation-set">An
+      <h4 data-number="8.2.3.3" id="nip-51-an-app-curation-set">An
       <em>app curation set</em></h4>
       <pre class="yaml"><code>{
     &quot;id&quot;: &quot;d8037fa866eb5acd2159960b3ada7284172f7d687b5289cc72a96ca2b431b611&quot;,
@@ -715,9 +689,11 @@
     &quot;sig&quot;: &quot;c1ce0a04521c020ae7485307cd86285530c1f778766a3fd594d662a73e7c28f307d7cd9a9ab642ae749fce62abbabb3a32facfe8d19a21fba551b60fae863d95&quot;,
     &quot;kind&quot;: 30267,
     &quot;created_at&quot;: 1729302793,
-    &quot;content&quot;: &quot;My nostr app selection&quot;,
+    &quot;content&quot;: &quot;&quot;,
     &quot;tags&quot;: [
         [&quot;d&quot;, &quot;nostr&quot;],
+        [&quot;title&quot;, &quot;My nostr app selection&quot;],
+        [&quot;f&quot;, &quot;android-arm64-v8a&quot;],
         [&quot;a&quot;, &quot;32267:7579076d9aff0a4cfdefa7e2045f2486c7e5d8bc63bfc6b45397233e1bbfcb19:com.example.app1&quot;],
         [&quot;a&quot;, &quot;32267:045f2486c7e5d8bc63bfc6b45397233e1bbfcb197579076d9aff0a4cfdefa7e2:net.example.app2&quot;],
         [&quot;a&quot;, &quot;32267:264387284e647ba6938995735ec8c7d5c5a6f026307d78ce6faa725737e55130:pl.code.app3&quot;]
