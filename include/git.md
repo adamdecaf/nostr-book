@@ -3,9 +3,9 @@
 This book was built from the following commit of [nostr-protocol/nips](https://github.com/nostr-protocol/nips). If something here disagrees with upstream, upstream wins.
 
 ```
-commit 8efedb126340e6e04fe23f79ce733ad525e3e9dc
+commit adf7c72659a9b4e61231bbf042b9af31e66bd082
 Author: fiatjaf <fiatjaf@gmail.com>
-Date:   Sat Dec 12 23:58:21 2026 -0300
+Date:   Sun Dec 13 20:45:10 2026 -0300
 
-    Zapstore spec (#2526)
+    remove list of kinds, refer to registry-of-kinds only.
 ```
