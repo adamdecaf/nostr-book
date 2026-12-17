@@ -4,7 +4,7 @@ Nostr's event shape is boring on purpose. Almost any app can be "a kind, some ta
 
 Time and performance come first. NIP-52 is calendar events and RSVPs. NIP-53 is live streaming and audio spaces, including live chat. NIP-F4 is podcasts — episodes and metadata that a Nostr client can treat as a show, not just a file link.
 
-Then publishing. Highlights (NIP-84) let you quote a passage and point back at the source. NIP-54 is a wiki. NIP-C0 is code snippets. NIP-73 is how to name something that lives off-Nostr — an ISBN, a DOI, a URL — so different clients can talk about the same book or paper. NIP-34 is git: repositories, patches, issues, and status, so you can host a workflow on relays instead of only on GitHub. NIP-5A is static websites (nsites), a way to publish a site as Nostr events.
+Then publishing. Highlights (NIP-84) let you quote a passage and point back at the source. NIP-54 is a wiki. NIP-C0 is code snippets. NIP-73 is how to name something that lives off-Nostr — an ISBN, a DOI, a URL — so different clients can talk about the same book or paper. NIP-34 is git: repositories, patches, issues, and status, so you can host a workflow on relays instead of only on GitHub. NIP-5A is static websites (nsites), a way to publish a site as Nostr events. NIP-82 does the same for software: applications, releases, and installable assets, so an app store can run on relays.
 
 Commerce and files sit together because both are about objects you might want to find later. NIP-15 is a full marketplace. It is unrecommended: too complicated; try classified listings (NIP-99) instead. File metadata (NIP-94) describes a blob. NIP-96 is HTTP file storage integration; it is unrecommended and replaced by Blossom (NIP-B7), which is how most new clients move images and video. NIP-35 is torrents.
 
@@ -21,6 +21,7 @@ Two playful NIPs show how far a kind can stretch. NIP-64 is chess games recorded
 - NIP-73 — External content IDs
 - NIP-34 — git stuff
 - NIP-5A — Static websites (nsites)
+- NIP-82 — Software applications
 - NIP-15 — Marketplace (unrecommended; try NIP-99)
 - NIP-99 — Classified listings
 - NIP-94 — File metadata

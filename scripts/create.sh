@@ -105,6 +105,7 @@ inputs=(
     nips/73.md # External Content IDs
     nips/34.md # git stuff
     nips/5A.md # Static Websites (nsites)
+    nips/82.md # Software Applications
     nips/15.md # Nostr Marketplace --- unrecommended
     nips/99.md # Classified Listings
     nips/94.md # File Metadata
