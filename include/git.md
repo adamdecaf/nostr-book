@@ -3,9 +3,9 @@
 This book was built from the following commit of [nostr-protocol/nips](https://github.com/nostr-protocol/nips). If something here disagrees with upstream, upstream wins.
 
 ```
-commit adf7c72659a9b4e61231bbf042b9af31e66bd082
-Author: fiatjaf <fiatjaf@gmail.com>
-Date:   Sun Dec 13 20:45:10 2026 -0300
+commit 6de9d2415411fbaf8f6fa808eb0332d643392479
+Author: Steve <263163432+mptfire@users.noreply.github.com>
+Date:   Wed Dec 16 20:09:51 2026 +0100
 
-    remove list of kinds, refer to registry-of-kinds only.
+    NIP-A3: add `scruple` payto payment type (#2584)
 ```
