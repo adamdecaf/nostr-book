@@ -188,6 +188,7 @@
       <li><a href="nip-73.html#nip-73" id="toc-nip-73">NIP-73</a></li>
       <li><a href="nip-34.html#nip-34" id="toc-nip-34">NIP-34</a></li>
       <li><a href="nip-5a.html#nip-5a" id="toc-nip-5a">NIP-5A</a></li>
+      <li><a href="nip-82.html#nip-82" id="toc-nip-82">NIP-82</a></li>
       <li><a href="nip-15.html#nip-15" id="toc-nip-15">NIP-15</a></li>
       <li><a href="nip-99.html#nip-99" id="toc-nip-99">NIP-99</a></li>
       <li><a href="nip-94.html#nip-94" id="toc-nip-94">NIP-94</a></li>
@@ -223,15 +224,15 @@
         <a class="pager-prev" href="nip-b7.html" accesskey="p" rel="prev">NIP-B7</a>
         <a class="pager-next" href="nip-64.html" accesskey="n" rel="next">NIP-64</a>
       </nav>
-      <h2 data-number="13.15" id="nip-35">NIP-35</h2>
-      <h3 data-number="13.15.1" id="nip-35-torrents">Torrents</h3>
+      <h2 data-number="13.16" id="nip-35">NIP-35</h2>
+      <h3 data-number="13.16.1" id="nip-35-torrents">Torrents</h3>
       <p><code>draft</code> <code>optional</code></p>
       <p>This NIP defined a new <code>kind 2003</code> which is a
       Torrent.</p>
       <p><code>kind 2003</code> is a simple torrent index where there is
       enough information to search for content and construct the magnet
       link. No torrent files exist on nostr.</p>
-      <h3 data-number="13.15.2" id="nip-35-tags">Tags</h3>
+      <h3 data-number="13.16.2" id="nip-35-tags">Tags</h3>
       <ul>
       <li><code>x</code>: V1 BitTorrent Info Hash, as seen in the <a
       href="https://www.bittorrent.org/beps/bep_0053.html">magnet
@@ -244,7 +245,7 @@
       <p>In order to make torrents searchable by general category, you
       SHOULD include a few tags like <code>movie</code>,
       <code>tv</code>, <code>HD</code>, <code>UHD</code> etc.</p>
-      <h3 data-number="13.15.3" id="nip-35-tag-prefixes">Tag
+      <h3 data-number="13.16.3" id="nip-35-tag-prefixes">Tag
       prefixes</h3>
       <p>Tag prefixes are used to label the content with references, ie.
       <code>["i", "imdb:1234"]</code></p>
@@ -297,13 +298,13 @@
     [&quot;t&quot;, &quot;4k&quot;],
   ]
 }</code></pre>
-      <h3 data-number="13.15.4" id="nip-35-torrent-comments">Torrent
+      <h3 data-number="13.16.4" id="nip-35-torrent-comments">Torrent
       Comments</h3>
       <p>A torrent comment is a <code>kind 2004</code> event which is
       used to reply to a torrent event.</p>
       <p>This event works exactly like a <code>kind 1</code> and should
       follow <code>NIP-10</code> for tagging.</p>
-      <h3 data-number="13.15.5"
+      <h3 data-number="13.16.5"
       id="nip-35-implementations">Implementations</h3>
       <ol type="1">
       <li><a href="https://git.v0l.io/Kieran/dtan">dtan.xyz</a></li>

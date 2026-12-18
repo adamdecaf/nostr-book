@@ -188,6 +188,7 @@
       <li><a href="nip-73.html#nip-73" id="toc-nip-73">NIP-73</a></li>
       <li><a href="nip-34.html#nip-34" id="toc-nip-34">NIP-34</a></li>
       <li><a href="nip-5a.html#nip-5a" id="toc-nip-5a">NIP-5A</a></li>
+      <li><a href="nip-82.html#nip-82" id="toc-nip-82">NIP-82</a></li>
       <li><a href="nip-15.html#nip-15" id="toc-nip-15">NIP-15</a></li>
       <li><a href="nip-99.html#nip-99" id="toc-nip-99">NIP-99</a></li>
       <li><a href="nip-94.html#nip-94" id="toc-nip-94">NIP-94</a></li>
@@ -223,13 +224,13 @@
         <a class="pager-prev" href="nip-94.html" accesskey="p" rel="prev">NIP-94</a>
         <a class="pager-next" href="nip-b7.html" accesskey="n" rel="next">NIP-B7</a>
       </nav>
-      <h2 data-number="13.13" id="nip-96">NIP-96</h2>
-      <h3 data-number="13.13.1"
+      <h2 data-number="13.14" id="nip-96">NIP-96</h2>
+      <h3 data-number="13.14.1"
       id="nip-96-http-file-storage-integration">HTTP File Storage
       Integration</h3>
       <p><code>draft</code> <code>unrecommended</code>
       <code>optional</code></p>
-      <h3 data-number="13.13.2"
+      <h3 data-number="13.14.2"
       id="nip-96-introduction">Introduction</h3>
       <p>This NIP defines a REST API for HTTP file storage servers
       intended to be used in conjunction with the nostr network. The API
@@ -239,7 +240,7 @@
       for storing, requesting nor retrieving data because, for
       simplicity, the server will not have to learn anything about nostr
       relays.</p>
-      <h3 data-number="13.13.3" id="nip-96-server-adaptation">Server
+      <h3 data-number="13.14.3" id="nip-96-server-adaptation">Server
       Adaptation</h3>
       <p>File storage servers wishing to be accessible by nostr users
       should opt-in by making available an https route at
@@ -290,7 +291,7 @@
     }
   }
 }</code></pre>
-      <h4 data-number="13.13.3.1" id="nip-96-relay-hints">Relay
+      <h4 data-number="13.14.3.1" id="nip-96-relay-hints">Relay
       Hints</h4>
       <p>Note: This section is not meant to be used by HTTP Servers.</p>
       <p>A nostr relay MAY redirect to someone else’s HTTP file storage
@@ -301,18 +302,18 @@
       fields must be absent.</p>
       <p>If the nostr relay is also an HTTP file storage server, it must
       use the “api_url” field instead.</p>
-      <h4 data-number="13.13.3.2"
+      <h4 data-number="13.14.3.2"
       id="nip-96-list-of-supporting-file-storage-servers">List of
       Supporting File Storage Servers</h4>
       <p>See
       https://github.com/aljazceru/awesome-nostr#nip-96-file-storage-servers.</p>
-      <h3 data-number="13.13.4" id="nip-96-auth">Auth</h3>
+      <h3 data-number="13.14.4" id="nip-96-auth">Auth</h3>
       <p>When indicated, <code>clients</code> must add an <a
       href="nip-98.html">NIP-98</a> <code>Authorization</code> header
       (<strong>optionally</strong> with the encoded <code>payload</code>
       tag set to the base64-encoded 256-bit SHA-256 hash of the file -
       not the hash of the whole request body).</p>
-      <h3 data-number="13.13.5" id="nip-96-upload">Upload</h3>
+      <h3 data-number="13.14.5" id="nip-96-upload">Upload</h3>
       <p><code>POST $api_url</code> as
       <code>multipart/form-data</code>.</p>
       <p><strong>AUTH required</strong></p>
@@ -360,7 +361,7 @@
       uploading a file and requesting <code>no_transform</code> clients
       should check that the hash matches in the response in order to
       detect if the file was modified.</p>
-      <h4 data-number="13.13.5.1" id="nip-96-response-codes">Response
+      <h4 data-number="13.14.5.1" id="nip-96-response-codes">Response
       codes</h4>
       <ul>
       <li><code>200 OK</code>: File upload exists, but is successful
@@ -446,7 +447,7 @@
       <p><code>clients</code> may also use the tags from the
       <code>nip94_event</code> to construct an <code>imeta</code>
       tag</p>
-      <h4 data-number="13.13.5.2" id="nip-96-delayed-processing">Delayed
+      <h4 data-number="13.14.5.2" id="nip-96-delayed-processing">Delayed
       Processing</h4>
       <p>Sometimes the server may want to place the uploaded file in a
       processing queue for deferred file processing.</p>
@@ -482,14 +483,14 @@
       field), possibly including optional metadata at
       <code>nip94_event.tags.*</code> fields that weren’t available
       before processing.</p>
-      <h4 data-number="13.13.5.3" id="nip-96-file-compression">File
+      <h4 data-number="13.14.5.3" id="nip-96-file-compression">File
       compression</h4>
       <p>File compression and other transformations like metadata
       stripping can be applied by the server. However, for all file
       actions, such as download and deletion, the
       <strong>original</strong> file SHA-256 hash is what identifies the
       file in the url string.</p>
-      <h3 data-number="13.13.6" id="nip-96-download">Download</h3>
+      <h3 data-number="13.14.6" id="nip-96-download">Download</h3>
       <p><code>GET $api_url/&lt;sha256-hash&gt;(.ext)</code></p>
       <p>The primary file download url informed at the upload’s response
       field <code>nip94_event.tags.*.url</code> can be that or not (it
@@ -512,14 +513,14 @@
       identify a file.</p>
       <p>Example:
       <code>$api_url/719171db19525d9d08dd69cb716a18158a249b7b3b3ec4bbdec5698dca104b7b.png</code></p>
-      <h4 data-number="13.13.6.1"
+      <h4 data-number="13.14.6.1"
       id="nip-96-media-transformations">Media Transformations</h4>
       <p><code>servers</code> may respond to some media transformation
       query parameters and ignore those they don’t support by serving
       the original media file without transformations.</p>
-      <h5 data-number="13.13.6.1.1"
+      <h5 data-number="13.14.6.1.1"
       id="nip-96-image-transformations">Image Transformations</h5>
-      <h6 data-number="13.13.6.1.1.1" id="nip-96-resizing">Resizing</h6>
+      <h6 data-number="13.14.6.1.1.1" id="nip-96-resizing">Resizing</h6>
       <p>Upon upload, <code>servers</code> may create resized image
       variants, such as thumbnails, respecting the original aspect
       ratio. <code>clients</code> may use the <code>w</code> query
@@ -528,7 +529,7 @@
       closest width to the parameter value or an image variant generated
       on the fly.</p>
       <p>Example: <code>$api_url/&lt;sha256-hash&gt;.png?w=32</code></p>
-      <h3 data-number="13.13.7" id="nip-96-deletion">Deletion</h3>
+      <h3 data-number="13.14.7" id="nip-96-deletion">Deletion</h3>
       <p><code>DELETE $api_url/&lt;sha256-hash&gt;(.ext)</code></p>
       <p><strong>AUTH required</strong></p>
       <p>Note that the <code>/&lt;sha256-hash&gt;</code> part is from
@@ -552,7 +553,7 @@
   &quot;status&quot;: &quot;success&quot;,
   &quot;message&quot;: &quot;File deleted.&quot;
 }</code></pre>
-      <h3 data-number="13.13.8" id="nip-96-listing-files">Listing
+      <h3 data-number="13.14.8" id="nip-96-listing-files">Listing
       files</h3>
       <p><code>GET $api_url?page=x&amp;count=y</code></p>
       <p><strong>AUTH required</strong></p>
@@ -579,13 +580,13 @@
   ]
 }</code></pre>
       <p><code>files</code> contains an array of NIP-94 events</p>
-      <h4 data-number="13.13.8.1" id="nip-96-query-args">Query args</h4>
+      <h4 data-number="13.14.8.1" id="nip-96-query-args">Query args</h4>
       <ul>
       <li><code>page</code> page number
       (<code>offset=page*count</code>)</li>
       <li><code>count</code> number of items per page</li>
       </ul>
-      <h3 data-number="13.13.9" id="nip-96-selecting-a-server">Selecting
+      <h3 data-number="13.14.9" id="nip-96-selecting-a-server">Selecting
       a Server</h3>
       <p>Note: HTTP File Storage Server developers may skip this
       section. This is meant for client developers.</p>

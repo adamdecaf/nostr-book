@@ -188,6 +188,7 @@
       <li><a href="nip-73.html#nip-73" id="toc-nip-73">NIP-73</a></li>
       <li><a href="nip-34.html#nip-34" id="toc-nip-34">NIP-34</a></li>
       <li><a href="nip-5a.html#nip-5a" id="toc-nip-5a">NIP-5A</a></li>
+      <li><a href="nip-82.html#nip-82" id="toc-nip-82">NIP-82</a></li>
       <li><a href="nip-15.html#nip-15" id="toc-nip-15">NIP-15</a></li>
       <li><a href="nip-99.html#nip-99" id="toc-nip-99">NIP-99</a></li>
       <li><a href="nip-94.html#nip-94" id="toc-nip-94">NIP-94</a></li>
@@ -220,11 +221,11 @@
     </nav>
     <div class="main">
       <nav class="pager" aria-label="Nearby sections">
-        <a class="pager-prev" href="nip-5a.html" accesskey="p" rel="prev">NIP-5A</a>
+        <a class="pager-prev" href="nip-82.html" accesskey="p" rel="prev">NIP-82</a>
         <a class="pager-next" href="nip-99.html" accesskey="n" rel="next">NIP-99</a>
       </nav>
-      <h2 data-number="13.10" id="nip-15">NIP-15</h2>
-      <h3 data-number="13.10.1" id="nip-15-nostr-marketplace">Nostr
+      <h2 data-number="13.11" id="nip-15">NIP-15</h2>
+      <h3 data-number="13.11.1" id="nip-15-nostr-marketplace">Nostr
       Marketplace</h3>
       <p><code>draft</code> <code>unrecommended</code>
       <code>optional</code></p>
@@ -234,7 +235,7 @@
       href="https://github.com/lnbits/nostrmarket">NostrMarket</a> and
       <a href="https://github.com/PlebeianTech/plebeian-market">Plebeian
       Market</a>.</p>
-      <h3 data-number="13.10.2" id="nip-15-terms">Terms</h3>
+      <h3 data-number="13.11.2" id="nip-15-terms">Terms</h3>
       <ul>
       <li><code>merchant</code> - seller of products with NOSTR
       key-pair</li>
@@ -248,10 +249,10 @@
       <li><code>marketplace</code> - clientside software for searching
       <code>stalls</code> and purchasing <code>products</code></li>
       </ul>
-      <h3 data-number="13.10.3"
+      <h3 data-number="13.11.3"
       id="nip-15-nostr-marketplace-clients">Nostr Marketplace
       Clients</h3>
-      <h4 data-number="13.10.3.1" id="nip-15-merchant-admin">Merchant
+      <h4 data-number="13.11.3.1" id="nip-15-merchant-admin">Merchant
       admin</h4>
       <p>Where the <code>merchant</code> creates, updates and deletes
       <code>stalls</code> and <code>products</code>, as well as where
@@ -261,7 +262,7 @@
       clientside, but for <code>convenience</code> and uptime,
       implementations will likely have a server client listening for
       NOSTR events.</p>
-      <h4 data-number="13.10.3.2"
+      <h4 data-number="13.11.3.2"
       id="nip-15-marketplace">Marketplace</h4>
       <p><code>Marketplace</code> software should be entirely
       clientside, either as a stand-alone app, or as a purely frontend
@@ -272,7 +273,7 @@
       site, with basket and checkout. <code>Marketplaces</code> may also
       wish to include a <code>customer</code> support area for direct
       message communication with <code>merchants</code>.</p>
-      <h3 data-number="13.10.4"
+      <h3 data-number="13.11.4"
       id="nip-15-merchant-publishingupdating-products-event"><code>Merchant</code>
       publishing/updating products (event)</h3>
       <p>A merchant can publish these events: | Kind | | Description | |
@@ -285,7 +286,7 @@
       <code>direct_message</code> | Communicate with the customer. The
       messages can be plain-text or JSON. | | <code>5</code> |
       <code>delete</code> | Delete a product or a stall. |</p>
-      <h4 data-number="13.10.4.1"
+      <h4 data-number="13.11.4.1"
       id="nip-15-event-30017-create-or-update-a-stall.">Event
       <code>30017</code>: Create or update a stall.</h4>
       <p><strong>Event Content</strong></p>
@@ -323,7 +324,7 @@
       <li>the <code>d</code> tag is required, its value MUST be the same
       as the stall <code>id</code>.</li>
       </ul>
-      <h4 data-number="13.10.4.2"
+      <h4 data-number="13.11.4.2"
       id="nip-15-event-30018-create-or-update-a-product">Event
       <code>30018</code>: Create or update a product</h4>
       <p><strong>Event Content</strong></p>
@@ -390,7 +391,7 @@
       (<code>food</code>, <code>fruits</code>). Multiple <code>t</code>
       tags can be present.</li>
       </ul>
-      <h3 data-number="13.10.5" id="nip-15-checkout-events">Checkout
+      <h3 data-number="13.11.5" id="nip-15-checkout-events">Checkout
       events</h3>
       <p>All checkout events are sent as JSON strings using <a
       href="nip-04.html">NIP-04</a>.</p>
@@ -425,7 +426,7 @@
       </tr>
       </tbody>
       </table>
-      <h4 data-number="13.10.5.1"
+      <h4 data-number="13.11.5.1"
       id="nip-15-step-1-customer-order-event">Step 1:
       <code>customer</code> order (event)</h4>
       <p>The below JSON goes in content of <a
@@ -451,7 +452,7 @@
 }
 </code></pre>
       <p><em>Open</em>: is <code>contact.nostr</code> required?</p>
-      <h4 data-number="13.10.5.2"
+      <h4 data-number="13.11.5.2"
       id="nip-15-step-2-merchant-request-payment-event">Step 2:
       <code>merchant</code> request payment (event)</h4>
       <p>Sent back from the merchant for payment. Any payment option is
@@ -485,7 +486,7 @@
     }
   ]
 }</code></pre>
-      <h4 data-number="13.10.5.3"
+      <h4 data-number="13.11.5.3"
       id="nip-15-step-3-merchant-verify-paymentshipped-event">Step 3:
       <code>merchant</code> verify payment/shipped (event)</h4>
       <p>Once payment has been received and processed.</p>
@@ -498,7 +499,7 @@
   &quot;paid&quot;: &lt;bool: has received payment&gt;,
   &quot;shipped&quot;: &lt;bool: has been shipped&gt;,
 }</code></pre>
-      <h3 data-number="13.10.6"
+      <h3 data-number="13.11.6"
       id="nip-15-customize-marketplace">Customize Marketplace</h3>
       <p>Create a customized user experience using the
       <code>naddr</code> from <a
@@ -512,7 +513,7 @@
       can encompass elements such as market name, description, logo,
       banner, themes, and even color schemes, offering a tailored and
       unique marketplace experience.</p>
-      <h4 data-number="13.10.6.1"
+      <h4 data-number="13.11.6.1"
       id="nip-15-event-30019-create-or-update-marketplace-uiux">Event
       <code>30019</code>: Create or update marketplace UI/UX</h4>
       <p><strong>Event Content</strong></p>
@@ -531,8 +532,8 @@
       <p>This event leverages naddr to enable comprehensive
       customization and sharing of marketplace configurations, fostering
       a unique and engaging marketplace environment.</p>
-      <h3 data-number="13.10.7" id="nip-15-auctions">Auctions</h3>
-      <h4 data-number="13.10.7.1"
+      <h3 data-number="13.11.7" id="nip-15-auctions">Auctions</h3>
+      <h4 data-number="13.11.7.1"
       id="nip-15-event-30020-create-or-update-a-product-sold-as-an-auction">Event
       <code>30020</code>: Create or update a product sold as an
       auction</h4>
@@ -571,7 +572,7 @@
       <code>start_date</code>, specified by
       <code>duration</code>.</p></li>
       </ul>
-      <h4 data-number="13.10.7.2" id="nip-15-event-1021-bid">Event
+      <h4 data-number="13.11.7.2" id="nip-15-event-1021-bid">Event
       <code>1021</code>: Bid</h4>
       <pre class="yaml"><code>{
     &quot;content&quot;: &lt;int, amount of sats&gt;,
@@ -591,7 +592,7 @@
       is always attached to one “version”. Editing the auction after a
       bid would result in the new product losing the bid!</p>
       </blockquote>
-      <h4 data-number="13.10.7.3"
+      <h4 data-number="13.11.7.3"
       id="nip-15-event-1022-bid-confirmation">Event <code>1022</code>:
       Bid confirmation</h4>
       <p><strong>Event Content</strong>:</p>
@@ -635,16 +636,16 @@
       initial duration is extended. So the actual end date of an auction
       is always
       <code>start_date + duration + (SUM(c.duration_extended) FOR c in all confirmations</code>.</p>
-      <h3 data-number="13.10.8"
+      <h3 data-number="13.11.8"
       id="nip-15-customer-support-events">Customer support events</h3>
       <p>Customer support is handled over whatever communication method
       was specified. If communicating via nostr, <a
       href="nip-04.html">NIP-04</a> is used.</p>
-      <h3 data-number="13.10.9" id="nip-15-additional">Additional</h3>
+      <h3 data-number="13.11.9" id="nip-15-additional">Additional</h3>
       <p>Standard data models can be found <a
       href="https://raw.githubusercontent.com/lnbits/nostrmarket/main/models.py">here</a></p>
       <nav class="pager pager-bottom" aria-label="Nearby sections">
-        <a class="pager-prev" href="nip-5a.html" rel="prev">NIP-5A</a>
+        <a class="pager-prev" href="nip-82.html" rel="prev">NIP-82</a>
         <a class="pager-next" href="nip-99.html" rel="next">NIP-99</a>
       </nav>
     </div>
