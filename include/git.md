@@ -3,9 +3,9 @@
 This book was built from the following commit of [nostr-protocol/nips](https://github.com/nostr-protocol/nips). If something here disagrees with upstream, upstream wins.
 
 ```
-commit 6de9d2415411fbaf8f6fa808eb0332d643392479
-Author: Steve <263163432+mptfire@users.noreply.github.com>
-Date:   Wed Dec 16 20:09:51 2026 +0100
+commit 521ec773f108784b3670911d64302f5e43c7eb76
+Author: Atsushi Okada <37263867+atsu6@users.noreply.github.com>
+Date:   Wed Dec 23 05:50:07 2026 +0900
 
-    NIP-A3: add `scruple` payto payment type (#2584)
+    NIP-67: fix the subscription ID in the auth example (#2589)
 ```
