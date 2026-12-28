@@ -408,6 +408,40 @@
       can display that option for users when creating or editing groups)
       relays should serve a status code <code>204</code> at
       <code>https://relay.tld/.well-known/nip29/livekit</code>.</p>
+      <h4 data-number="7.2.9.1"
+      id="nip-29-reactions-in-av-spaces">Reactions in AV spaces</h4>
+      <p>Clients MAY let participants send emoji reactions during a
+      call. A reaction is not a Nostr event. It is a LiveKit data
+      message, so it is not signed, published to relays or stored, and
+      it reaches only the people currently in the room.</p>
+      <p>A reaction MUST be sent as a single reliable data message to
+      the whole room on the topic <code>nostr.reaction</code>. Clients
+      MUST NOT use LiveKit text or byte streams for reactions, because
+      any participant could then make every receiver hold an unbounded
+      stream open.</p>
+      <p>The payload is plain UTF-8 text and nothing else: either one
+      unicode emoji, such as <code>🎉</code>, or one <code>https</code>
+      URL of a custom emoji image, such as
+      <code>https://example.org/parrot.gif</code>.</p>
+      <p>Receivers MUST discard messages that arrive from a participant
+      the receiver doesn’t yet recognize, and payloads that are neither
+      an emoji nor an <code>https</code> URL. Clients that do not render
+      custom emoji images MAY discard URL payloads.</p>
+      <p>The sender is the public key formed by the first 64 characters
+      of the message’s participant identity (see the JWT
+      <code>sub</code> requirement above), not the full identity, which
+      may carry a per-device suffix. Clients SHOULD hide reactions from
+      users the receiver has muted or blocked.</p>
+      <p>Sending requires the <code>canPublishData</code> grant. Relays
+      SHOULD omit it from listen-only tokens, and clients SHOULD hide
+      the reaction control when it is missing.</p>
+      <p>Clients SHOULD show a reaction for a few seconds and SHOULD
+      rate-limit reactions per sender. LiveKit already numbers reliable
+      packets, resends them after a resume and drops repeats, so a
+      sender MUST NOT retry a failed send. A sender SHOULD show its own
+      reaction immediately. Reactions are not replayed to participants
+      who join later. How a reaction is displayed is left to each
+      client.</p>
       <h3 data-number="7.2.10" id="nip-29-event-definitions">Event
       definitions</h3>
       <p>These are the events expected to be found in NIP-29 groups.</p>

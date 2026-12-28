@@ -3,9 +3,9 @@
 This book was built from the following commit of [nostr-protocol/nips](https://github.com/nostr-protocol/nips). If something here disagrees with upstream, upstream wins.
 
 ```
-commit d3918715dcf5419cb8f17d93d580754112f6119c
-Author: dhyabi2 <32069256+dhyabi2@users.noreply.github.com>
-Date:   Wed Dec 23 16:42:29 2026 +0400
+commit 8b67ed190132be48668d8d0e04384e25f842435c
+Author: Logen <79722764+btcforplebs@users.noreply.github.com>
+Date:   Sun Dec 27 09:38:01 2026 -0500
 
-    NIP-A3: render Nano (XNO) targets with its nano: URI scheme (#2591)
+    NIP-29: emoji reactions in AV spaces (#2583)
 ```
